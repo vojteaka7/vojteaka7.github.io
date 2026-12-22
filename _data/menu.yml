@@ -10,10 +10,10 @@ entries:
 
   - title: kontakt
     entries:
-      - title: email: vojtech.cecka [vy víte co] gmail.com
-      - title: github: vojteaka7
+      - title: email = vojtech.cecka [vy víte co] gmail.com
+      - title: github = vojteaka7
         url: https://github.com/vojteaka7/
-      - title: tumblr: vojteaka
+      - title: tumblr = vojteaka
         url: https://www.tumblr.com/blog/vojteaka
 
   - title: příspěvky
