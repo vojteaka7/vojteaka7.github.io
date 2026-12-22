@@ -1,5 +1,5 @@
 ---
-title: Popularita štědrovečerních podmínek
+title: Popularita štědrovečerních pohádek
 ---
 
 > Jen pro info: tento článek vznikl po Vánocích, v lednu 2026 a pokud půjde podle plánu, měl by tento článek vyjít začátkem prosince 2026
