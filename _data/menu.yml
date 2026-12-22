@@ -4,19 +4,16 @@
 entries:
   - title: o mně
     entries:
-      - title: 👋jmenuji se Vojta Čečka
-      - title: 🏫jsem student Biskupského gymnázia v Hradci Králové
-      - title: 🏃‍♂️baví mě orientační běh
-      - title: 👨‍💻a programování
+      - title: 👋jmenuju se Vojta
+      - title: orientační běh 🏃‍♂️ a programování 👨‍💻
       - title: 🌈proud to be gay
 
   - title: kontakt
     entries:
-      - title: email
-        url: mailto:vojtech.cecka@gmail.com
-      - title: github
+      - title: email: vojtech.cecka [vy víte co] gmail.com
+      - title: github: vojteaka7
         url: https://github.com/vojteaka7/
-      - title: tumblr
+      - title: tumblr: vojteaka
         url: https://www.tumblr.com/blog/vojteaka
 
   - title: příspěvky
